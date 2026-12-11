@@ -14,7 +14,8 @@ children in the school may not be medically fit for participating in some of the
 that some children are not medically fit to participate in any sports event. The school records the
 winner in each event rather than the detailed scores. However, a comment is stored for each
 game with detailed scores and other game details.
-Transaction requirements:
+
+# Transaction requirements:
 1. List all the events and their scheduled times.
 2. List all the winners and the corresponding event details.
 3. List the staff not supervising any event.
@@ -82,8 +83,10 @@ features you added to make your tables preserve data integrity. [5 marks]
 your submission document. [5 marks]
 10. Briefly explain the top three lessons learnt and/or insights gained from your experience of
 designing and implementing this database. [6 marks]
-page 4 of 4
-Marking Criteria
+
+
+# Marking Criteria
+
 CGS D: For Task 1, your explanations of the rationale for revising requirements are not technically sound.
 For Task 2, the (E)ER diagram is incomplete. For Task 3, the explanation of the top challenge is not
 technically sound. For Task 4, the relation schemas lack required components of the relational model. For
@@ -91,6 +94,7 @@ Tasks 5-7, your explanations are not technically sound. For Task 8, the MYSQL ta
 the required features of the relational model. For Task 9, appropriate data is not inserted into the database.
 For Task 10, your insights/lessons are not meaningful. In general, the quality of explanations is poor, and
 explanations fail to demonstrate understanding of relational database theory.
+
 CGS C: For Task 1, your explanations of the rationale for revising requirements are technically sound to a
 reasonable level. For Task 2, the (E)ER diagram is reasonably complete. For Task 3, the explanation of the
 top challenge is technically sound to a reasonable level. For Task 4, the relation schemas have a reasonable
@@ -99,6 +103,7 @@ sound to a reasonable level. For Task 8, the MYSQL tables implement a reasonable
 features of the relational model. For Task 9, reasonably appropriate data is inserted into the database. For
 Task 10, your insights/lessons are meaningful to a reasonable level. In general, explanations have reasonable
 quality and demonstrate a reasonable depth of understanding of relational database theory.
+
 CGS B: For Task 1, good, technically sound explanations of the rationale for revising requirements are
 provided. For Task 2, the (E)ER diagram is mostly complete. For Task 3, good explanations that are
 technically sound are provided for the top challenge. For Task 4, the relation schemas have a good number of
@@ -107,6 +112,7 @@ explanations. For Task 8, the MYSQL tables implement a good number of the requir
 relational model. For Task 9, good data is inserted into the database. For Task 10, your insights/lessons are
 meaningful and well-explained. In general, good-quality explanations are provided, demonstrating a good
 depth of understanding of relational database theory.
+
 CGS A: For Task 1, excellent, technically sound explanations of the rationale for revising requirements are
 provided. For Task 2, the (E)ER diagram is complete. For Task 3, excellent explanations that are technically
 sound are provided for the top challenge. For Task 4, the relation schemas have all the required components
@@ -115,7 +121,9 @@ MYSQL tables implement all the required features of the relational model. For Ta
 inserted into the database. For Task 10, your insights/lessons are meaningful, and the associated
 explanations are excellent. In general, good-quality explanations are provided, demonstrating a good depth
 of understanding of relational database theory.
-Submission Instructions
+
+# Submission Instructions
+
 You should submit your answers to the tasks above and upload your submission document to
 MyAberdeen by the deadline. Your submission document should be named “CS5097-ASMNT2-
 Your Group Name”. For instance, “CS5097-ASMNT2-Group10.pdf”. You should also submit your
